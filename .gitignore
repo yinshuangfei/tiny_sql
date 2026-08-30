@@ -1,0 +1,7 @@
+/target/
+/data/
+**/*.rs.bk
+*.pdb
+.idea/
+.vscode/*
+!.vscode/settings.json

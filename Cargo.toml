@@ -1,0 +1,8 @@
+[package]
+name = "tiny-sql"
+version = "0.1.0"
+edition = "2021"
+description = "A small MySQL-compatible SQL server"
+license = "MIT"
+
+[dependencies]

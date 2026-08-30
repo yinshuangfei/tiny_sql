@@ -1,0 +1,12 @@
+#!/bin/bash
+# Cursor 自带 rust-analyzer；避开 rustup 代理（未安装 rust-analyzer 组件）。
+set -euo pipefail
+export PATH="/usr/bin:${PATH}"
+
+shopt -s nullglob
+candidates=(/home/ysf/.cursor-server/extensions/rust-lang.rust-analyzer-*/server/rust-analyzer)
+if ((${#candidates[@]} == 0)); then
+  echo "rust-analyzer not found in Cursor extensions" >&2
+  exit 1
+fi
+exec "${candidates[-1]}" "$@"

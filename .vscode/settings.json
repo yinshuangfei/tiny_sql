@@ -1,0 +1,13 @@
+{
+  "rust-analyzer.server.path": "${workspaceFolder}/scripts/rust-analyzer",
+  "rust-analyzer.server.extraEnv": {
+    "PATH": "/usr/bin:/home/ysf/.cargo/bin"
+  },
+  "rust-analyzer.cargo.extraEnv": {
+    "PATH": "/usr/bin:/home/ysf/.cargo/bin"
+  },
+  "rust-analyzer.check.extraEnv": {
+    "PATH": "/usr/bin:/home/ysf/.cargo/bin"
+  },
+  "rust-analyzer.cargo.sysrootSrc": "/home/ysf/.local/lib/rust-src/library"
+}

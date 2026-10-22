@@ -278,8 +278,7 @@ pub fn serve_forever(host: &str, port: u16, engine: Arc<Engine>, verbose: bool) 
     );
     eprintln!(
         "server version {SERVER_VERSION}  default database 'tiny'  data={}",
-        engine
-            .data_dir_display()
+        engine.data_dir_display()
     );
     for incoming in listener.incoming() {
         match incoming {
